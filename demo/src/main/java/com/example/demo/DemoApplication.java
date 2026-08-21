@@ -12,6 +12,8 @@ public class DemoApplication {
 		System.out.println("Hello Developer");
 			System.out.println("Hello Bunty");
 			System.out.println("Let's learn Spring Boot - logger added");
+			System.out.println("PBI77452-AddLoggers-bugFix");
+			
 
 
 	}
